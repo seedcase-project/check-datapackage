@@ -2119,11 +2119,11 @@ wheels = [
 
 [[package]]
 name = "python-jsonpath"
-version = "2.3.0"
+version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3f/29/c9e0c39ed2d4b85695f6caa1e05e36db125478fe70a83409d32d57407769/python_jsonpath-2.3.0.tar.gz", hash = "sha256:d141741899950da3183415e66d4d5037d5423e307845cbd0a814605d324749f7", size = 54500, upload-time = "2026-11-22T07:11:48.21Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/d6/86e81dcadcf0f193c9c71824585cde49f95f730a4dbb3e3619ad4eedad06/python_jsonpath-2.4.1.tar.gz", hash = "sha256:eab90438ac15df828449a91f43c01311936f1e898042f6afef8797d62c35acb6", size = 55419, upload-time = "2026-12-13T09:41:40.749Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b2/ff/4ca86e5785f98f8d4d5dfbe72a674a36243f18c758754504f9f3252205bb/python_jsonpath-2.3.0-py3-none-any.whl", hash = "sha256:df4dad45cda24635d4a3e683bd29dc6396dea1b3b82fc8ae5cf1ceedc02652ce", size = 68527, upload-time = "2026-11-22T07:11:47.039Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/a4/683c71d2bbd921e322a410257a04eb5233d252d7f4e4cb62e403478e4a5d/python_jsonpath-2.4.1-py3-none-any.whl", hash = "sha256:1a5e005a6e0bde823b24dacf1d3fbdf9572c220763aaf08456f2fc4ea17725d3", size = 69444, upload-time = "2026-12-13T09:41:39.382Z" },
 ]
 
 [[package]]
